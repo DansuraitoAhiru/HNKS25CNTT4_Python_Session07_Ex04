@@ -17,8 +17,8 @@ quantity = int(input("Nhập số lượng phiếu: "))     # nhập vào số l
 if quantity <= 0:       # ktra số lượng phiếu < 0 thì in ko hợp lệ
     print("Số lượng phiếu ko hợp lệ")
 else:    # hợp lệ thì dùng for lặp theo số phiếu
-    for i in range(quantity):
-        print(f"\nPhiếu đăng ký {i+1}: ")
+    for i in range(1, quantity+1):
+        print(f"\nPhiếu đăng ký {i}: ")
         raw_data = input("Nhập thông tin đăng ký: ")   # nhập thông tin
 
         infos = raw_data.split("|")   # tạo biến chứa danh sách các thông tin
